@@ -1,0 +1,931 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9178成长漫画_青少年成长主题漫画_亲子共读漫画成长系列</title>
+<meta name="description" content="9178成长漫画专注青少年成长主题漫画创作，提供成长漫画书单、亲子共读指南与校园成长漫画连载，助力孩子理解情绪、建立自信、培养好习惯。">
+<meta name="keywords" content="9178成长漫画,成长漫画,青少年成长漫画,亲子共读,校园成长漫画,儿童漫画书">
+<meta name="author" content="9178成长漫画">
+<meta property="og:title" content="9178成长漫画_青少年成长主题漫画_亲子共读漫画成长系列">
+<meta property="og:description" content="9178成长漫画以漫画讲成长故事，覆盖情绪管理、自信建立、习惯养成与同龄相处，适合亲子共读与校园阅读。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1f4e79">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f4e79;
+  --brand-2:#2e7bb8;
+  --brand-soft:#e8f1f9;
+  --accent:#ef8a3c;
+  --accent-soft:#fdf0e4;
+  --ink:#16202b;
+  --ink-2:#41505f;
+  --line:#d8e2ec;
+  --bg:#f6f9fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(31,78,121,.10);
+  --shadow-lg:0 18px 48px rgba(31,78,121,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand-2);color:#fff}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.22rem;font-weight:800;letter-spacing:.02em;color:var(--brand);
+  white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:2.4rem;height:2.4rem;border-radius:.7rem;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.82rem;font-weight:800;letter-spacing:-.02em;
+}
+.nav{margin-left:auto}
+.nav-toggle{
+  display:none;background:var(--brand-soft);color:var(--brand);border:1px solid var(--line);
+  border-radius:.7rem;padding:.45rem .8rem;font-size:.95rem;font-weight:700;cursor:pointer;
+}
+.nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav a{
+  display:block;padding:.45rem .7rem;border-radius:.6rem;font-size:.95rem;color:var(--ink-2);font-weight:600;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+/* hero */
+.hero{
+  background:
+    radial-gradient(1200px 500px at 88% -10%,rgba(46,123,184,.20),transparent 60%),
+    linear-gradient(180deg,#eef5fb,#f6f9fc 70%);
+  padding:3.4rem 0 3rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--accent-soft);color:#a4500f;border-radius:999px;
+  padding:.3rem .85rem;font-size:.86rem;font-weight:800;letter-spacing:.04em;
+}
+h1{
+  font-size:clamp(1.75rem,4.1vw,2.75rem);
+  line-height:1.28;margin:.85rem 0 .9rem;letter-spacing:-.01em;
+}
+h1 em{font-style:normal;color:var(--brand-2);background:linear-gradient(180deg,transparent 62%,rgba(239,138,60,.35) 0)}
+.hero p.lead{font-size:1.06rem;color:var(--ink-2);margin:0 0 1.5rem;max-width:38rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.5rem;border-radius:.8rem;font-weight:800;font-size:1rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{background:#173d61;transform:translateY(-2px);box-shadow:var(--shadow-lg);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand-2);transform:translateY(-2px);text-decoration:none}
+.hero-art{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid var(--line);background:#fff;
+}
+.hero-art img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.6rem;flex-wrap:wrap}
+.hero-stats div{min-width:6.5rem}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.hero-stats span{font-size:.86rem;color:var(--ink-2)}
+/* sections */
+section{padding:3.6rem 0}
+.section-head{max-width:52rem;margin-bottom:2rem}
+.section-head h2{
+  font-size:clamp(1.4rem,2.6vw,2rem);line-height:1.35;margin:.35rem 0 .7rem;
+}
+.section-head p{color:var(--ink-2);margin:0}
+.tagline{
+  font-size:.82rem;font-weight:800;letter-spacing:.14em;color:var(--brand-2);text-transform:uppercase;
+}
+.grid{display:grid;gap:1.4rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:0 2px 10px rgba(31,78,121,.05);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd4e8}
+.card h3{font-size:1.12rem;margin:.2rem 0 .6rem}
+.card p{color:var(--ink-2);margin:0;font-size:.97rem}
+.card .icon{
+  width:2.6rem;height:2.6rem;border-radius:.8rem;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-size:1.1rem;margin-bottom:.6rem;font-weight:800;
+}
+/* filter + search */
+.toolbar{
+  display:flex;gap:.8rem;align-items:center;flex-wrap:wrap;margin-bottom:1.6rem;
+}
+.search-box{position:relative;flex:1 1 16rem;min-width:12rem}
+.search-box input{
+  width:100%;padding:.68rem 2.4rem .68rem .9rem;border-radius:.7rem;
+  border:1px solid var(--line);background:#fff;font-size:.96rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);outline:2px solid rgba(46,123,184,.25);outline-offset:1px}
+.search-box::after{content:"🔍";position:absolute;right:.8rem;top:50%;transform:translateY(-50%);font-size:.9rem;opacity:.6}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.42rem .95rem;
+  font-size:.9rem;font-weight:700;color:var(--ink-2);cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.is-on{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.9rem;color:var(--ink-2);margin:.2rem 0 1.2rem}
+/* series cards */
+.series-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.series{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:0 2px 10px rgba(31,78,121,.05);
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.series:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.series-figure{position:relative;overflow:hidden;background:#eaf2f9}
+.series-figure img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease}
+.series:hover .series-figure img{transform:scale(1.05)}
+.badge{
+  position:absolute;left:.8rem;top:.8rem;background:rgba(31,78,121,.9);color:#fff;
+  font-size:.78rem;font-weight:800;padding:.22rem .6rem;border-radius:.5rem;letter-spacing:.03em;
+}
+.series-body{padding:1.15rem 1.25rem 1.35rem;display:flex;flex-direction:column;flex:1}
+.series-body h3{font-size:1.06rem;margin:0 0 .45rem}
+.series-body p{color:var(--ink-2);font-size:.94rem;margin:0 0 .9rem}
+.meta{font-size:.83rem;color:#6a7b8c;margin-bottom:.85rem;display:flex;gap:.6rem;flex-wrap:wrap}
+.series-actions{display:flex;gap:.5rem;align-items:center;margin-top:auto;flex-wrap:wrap}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:.6rem;padding:.38rem .7rem;
+  font-size:.85rem;font-weight:700;color:var(--ink-2);cursor:pointer;transition:.18s;display:inline-flex;gap:.3rem;align-items:center;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini.liked{background:#fdeee2;border-color:var(--accent);color:#a4500f}
+.mini.saved{background:var(--brand-soft);border-color:var(--brand-2);color:var(--brand)}
+.mini[hidden]{display:none}
+/* steps */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative;
+}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;right:1rem;top:.8rem;font-size:2.2rem;font-weight:900;color:var(--brand-soft);line-height:1;
+}
+.step h3{font-size:1rem;margin:.3rem 0 .5rem}
+.step p{font-size:.93rem;color:var(--ink-2);margin:0}
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);border:1px solid var(--line);aspect-ratio:4/3;object-fit:cover;width:100%}
+.split h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:.3rem 0 .8rem}
+.split p{color:var(--ink-2)}
+.checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem}
+.checklist li{display:flex;gap:.6rem;align-items:flex-start;font-size:.96rem;color:var(--ink-2)}
+.checklist li::before{content:"✓";color:#fff;background:var(--brand-2);border-radius:50%;width:1.25rem;height:1.25rem;display:grid;place-items:center;font-size:.78rem;flex:0 0 auto;margin-top:.35rem}
+/* article list */
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.4rem;
+  display:flex;flex-direction:column;gap:.5rem;transition:transform .2s ease,box-shadow .2s ease;
+}
+.article:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.article h3{font-size:1.05rem;margin:0}
+.article p{color:var(--ink-2);font-size:.94rem;margin:0}
+.article-foot{display:flex;justify-content:space-between;align-items:center;gap:.6rem;flex-wrap:wrap;margin-top:.4rem}
+.tag{font-size:.78rem;font-weight:800;background:var(--brand-soft);color:var(--brand);border-radius:.5rem;padding:.18rem .6rem}
+/* faq */
+.faq{display:grid;gap:.75rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:.9rem;padding:.2rem 1.1rem;
+  transition:border-color .2s;
+}
+details[open]{border-color:var(--brand-2);box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;list-style:none;padding:.9rem 1.6rem .9rem 0;font-weight:700;font-size:1rem;position:relative;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{
+  content:"＋";position:absolute;right:0;top:50%;transform:translateY(-50%);
+  color:var(--brand-2);font-weight:800;font-size:1.05rem;
+}
+details[open] summary::after{content:"－"}
+details p{margin:0 0 1rem;color:var(--ink-2);font-size:.95rem}
+/* newsletter */
+.cta{
+  background:linear-gradient(135deg,#1f4e79,#2e7bb8);
+  color:#fff;border-radius:22px;padding:2.4rem;display:grid;grid-template-columns:1.1fr .9fr;gap:1.8rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta h2{margin:.2rem 0 .7rem;font-size:clamp(1.35rem,2.4vw,1.85rem)}
+.cta p{color:#dbeaf7;margin:0}
+.cta .tagline{color:#ffd2a8}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap}
+.form-row input{
+  flex:1 1 12rem;padding:.75rem .9rem;border-radius:.7rem;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.95);color:var(--ink);font-size:.96rem;
+}
+.form-row input:focus{outline:2px solid #ffd2a8;outline-offset:2px}
+.form-row .btn-primary{background:#fff;color:var(--brand);box-shadow:none}
+.form-row .btn-primary:hover{background:#eaf2f9;color:var(--brand)}
+.form-msg{font-size:.9rem;color:#ffd2a8;min-height:1.4rem;margin-top:.6rem}
+/* footer */
+.site-footer{background:#122a41;color:#c6d8e8;padding:3rem 0 1.6rem;margin-top:3.6rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .9rem}
+.site-footer p{font-size:.92rem;color:#a9c1d6;margin:0 0 .8rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.site-footer a{color:#c6d8e8;font-size:.92rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.86rem;color:#8fa9c0;
+}
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#122a41;color:#fff;padding:.7rem 1.2rem;border-radius:.8rem;font-size:.92rem;font-weight:700;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:80;box-shadow:var(--shadow-lg);
+}
+.toast.is-on{opacity:1;transform:translate(-50%,0)}
+.top-btn{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand);
+  font-size:1.1rem;font-weight:800;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+}
+.top-btn.is-on{opacity:1;pointer-events:auto}
+.top-btn:hover{transform:translateY(-3px)}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .series-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  body{font-size:.98rem}
+  .header-inner{padding:.6rem 0}
+  .nav-toggle{display:inline-flex;margin-left:auto}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;display:none;box-shadow:0 12px 24px rgba(31,78,121,.10);
+  }
+  .nav.is-open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.7rem .8rem}
+  .hero{padding:2.2rem 0 2.2rem}
+  .g3,.g2,.series-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr;gap:1.4rem}
+  section{padding:2.6rem 0}
+  .footer-grid{grid-template-columns:1fr;gap:1.5rem}
+  .cta{padding:1.7rem}
+  .hero-stats{gap:1.1rem}
+}
+@media (max-width:420px){
+  .logo{font-size:1.05rem}
+  .logo-mark{width:2.1rem;height:2.1rem;font-size:.72rem}
+  .btn{padding:.7rem 1.15rem;font-size:.95rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://9178growth-comic.example/#website",
+      "name":"9178成长漫画",
+      "url":"https://9178growth-comic.example/",
+      "description":"9178成长漫画专注青少年成长主题漫画创作，涵盖情绪管理、自信建立、习惯养成与同龄相处等成长议题。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://9178growth-comic.example/#organization",
+      "name":"9178成长漫画",
+      "url":"https://9178growth-comic.example/",
+      "description":"9178成长漫画是一个面向家庭与校园的成长漫画创作工作室，长期连载校园成长漫画与亲子共读漫画系列。",
+      "foundingDate":"2019-09-01",
+      "areaServed":"中国大陆",
+      "knowsAbout":["成长漫画","青少年成长漫画","亲子共读","习惯养成","情绪管理"]
+    },
+    {
+      "@type":"FAQPage",
+      "@id":"https://9178growth-comic.example/#faq",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"9178成长漫画适合什么年龄段的孩子阅读？",
+          "acceptedAnswer":{
+            "@type":"Answer",
+            "text":"9178成长漫画的主体读者为小学中高年级到初中阶段的学生，低龄段建议亲子共读并配合家长引导；初中以上可独立阅读并参与延展讨论。"
+          }
+        },
+        {
+          "@type":"Question",
+          "name":"家长如何与孩子一起共读成长漫画？",
+          "acceptedAnswer":{
+            "@type":"Answer",
+            "text":"可先从一幅关键分镜开始提问，让孩子描述画面情绪，再对比自己的经历，最后用一句话总结收获，控制在十分钟内完成一轮讨论。"
+          }
+        },
+        {
+          "@type":"Question",
+          "name":"成长漫画如何支持学校班会与社团使用？",
+          "acceptedAnswer":{
+            "@type":"Answer",
+            "text":"9178成长漫画为班会课与阅读社团提供分镜讨论卡与阅读任务单，可按主题分组开展角色扮演与观点记录，方便教师组织课堂互动。"
+          }
+        },
+        {
+          "@type":"Question",
+          "name":"连载更新节奏是怎样的？",
+          "acceptedAnswer":{
+            "@type":"Answer",
+            "text":"主线校园成长漫画每周更新一话，主题短篇集每月上线一期，亲子共读栏目每双周推送一次导读与任务建议。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="9178成长漫画首页">
+      <span class="logo-mark" aria-hidden="true">9178</span>
+      <span>9178成长漫画</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#series">漫画系列</a></li>
+        <li><a href="#guides">共读方法</a></li>
+        <li><a href="#topics">成长议题</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">订阅与联系</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <a id="top"></a>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">成长漫画原创工作室</span>
+        <h1 id="heroTitle">用一页漫画说清一件事：<em>9178成长漫画</em>陪孩子慢慢长大</h1>
+        <p class="lead">9178成长漫画把情绪管理、自信建立、习惯养成和同龄相处这些抽象的成长议题，画成看得懂、记得住、聊得开的故事。我们坚持每周连载校园成长漫画，每月推出主题短篇集，并与家长、教师一起打磨亲子共读的打开方式，让成长漫画成为家庭书架里被反复翻起的那一本。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#series">浏览漫画系列</a>
+          <a class="btn btn-ghost" href="#guides">查看共读方法</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>286</strong><span>连载漫画话数</span></div>
+          <div><strong>42</strong><span>主题短篇系列</span></div>
+          <div><strong>7 年</strong><span>持续创作时间</span></div>
+          <div><strong>18 万</strong><span>家庭共读记录</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=1200&q=70" alt="9178成长漫画的亲子共读场景，家长与孩子一起翻看成长主题漫画书" loading="eager" width="1200" height="900">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">About 9178</span>
+        <h2 id="aboutTitle">一支专门画“成长”的漫画团队</h2>
+        <p>9178成长漫画成立于 2019 年，核心成员来自漫画创作、儿童阅读研究与一线教学三个方向。我们相信成长不是被讲道理讲出来的，而是在一个具体的画面里被看见的：孩子认出那面镜子里的自己，于是愿意往前挪半步。这也是我们做成长漫画的起点。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">画</div>
+          <h3>分镜先于台词</h3>
+          <p>每一话成长漫画先确定三个关键分镜，再补台词。画面先让情绪成立，文字负责把感受说清楚，避免说教感压过故事本身。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">读</div>
+          <h3>儿童阅读研究打底</h3>
+          <p>选题会邀请阅读研究者参与，从真实家庭记录中提取高频成长困扰，再转成校园成长漫画的角色冲突与解决路径。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">用</div>
+          <h3>能被课堂使用</h3>
+          <p>成长漫画附带的讨论卡与任务单，可直接用于班会、阅读课与亲子共读，让一幅画变成一场十分钟的对话。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="series" aria-labelledby="seriesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">Series</span>
+        <h2 id="seriesTitle">9178成长漫画系列目录</h2>
+        <p>以下为当前在架的成长漫画系列，可按主题筛选或直接搜索关键词。每部作品都标注了适合的阅读方式与主要成长议题，方便家长与教师快速挑选。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="skip" for="seriesSearch">搜索漫画系列</label>
+          <input id="seriesSearch" type="search" placeholder="搜索系列名、议题或关键词，如 情绪、自信" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="按主题筛选">
+          <button class="chip is-on" data-filter="all" type="button">全部</button>
+          <button class="chip" data-filter="情绪" type="button">情绪管理</button>
+          <button class="chip" data-filter="自信" type="button">自信建立</button>
+          <button class="chip" data-filter="习惯" type="button">习惯养成</button>
+          <button class="chip" data-filter="相处" type="button">同龄相处</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">共显示 6 部系列。</p>
+
+      <div class="series-grid" id="seriesGrid">
+        <article class="series" data-tags="情绪 自信" data-title="情绪晴雨表 校园成长漫画">
+          <figure class="series-figure">
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=900&q=70" alt="情绪晴雨表系列中的校园成长漫画分镜，学生在教室里整理心情" loading="lazy" width="900" height="563">
+            <span class="badge">主线连载</span>
+          </figure>
+          <div class="series-body">
+            <h3>情绪晴雨表</h3>
+            <p>以天气比喻情绪变化，讲述一个总把委屈藏起来的学生，如何学会用语言说出“我现在不太舒服”。适合在情绪波动期共读。</p>
+            <div class="meta"><span>情绪管理</span><span>自信建立</span><span>每周一话</span></div>
+            <div class="series-actions">
+              <button class="mini like" type="button" data-count="128" aria-pressed="false">♥ 赞 <span>128</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="series" data-tags="自信 相处" data-title="举手的那一秒 青少年成长漫画">
+          <figure class="series-figure">
+            <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=70" alt="举手的那一秒系列中学生举手发言的成长漫画画面" loading="lazy" width="900" height="563">
+            <span class="badge">青少年</span>
+          </figure>
+          <div class="series-body">
+            <h3>举手的那一秒</h3>
+            <p>聚焦课堂里不敢开口的瞬间，用十二个连续分镜还原孩子从紧张到开口的心理变化，帮助读者找到属于自己的“第一秒”。</p>
+            <div class="meta"><span>自信建立</span><span>同龄相处</span><span>双周更新</span></div>
+            <div class="series-actions">
+              <button class="mini like" type="button" data-count="96" aria-pressed="false">♥ 赞 <span>96</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="series" data-tags="习惯" data-title="书包里的闹钟 习惯养成成长漫画">
+          <figure class="series-figure">
+            <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=900&q=70" alt="书包里的闹钟系列展示整理书包与时间管理的成长漫画插图" loading="lazy" width="900" height="563">
+            <span class="badge">亲子共读</span>
+          </figure>
+          <div class="series-body">
+            <h3>书包里的闹钟</h3>
+            <p>把时间管理拆成五个可执行的小动作，用漫画演示从“拖到最后一刻”到“提前十分钟出门”的完整过程，适合亲子共读。</p>
+            <div class="meta"><span>习惯养成</span><span>时间管理</span><span>每月一期</span></div>
+            <div class="series-actions">
+              <button class="mini like" type="button" data-count="74" aria-pressed="false">♥ 赞 <span>74</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="series" data-tags="相处 情绪" data-title="同桌这条线 校园成长漫画">
+          <figure class="series-figure">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=70" alt="同桌这条线系列描绘同日同桌相处与边界沟通的校园成长漫画" loading="lazy" width="900" height="563">
+            <span class="badge">校园日常</span>
+          </figure>
+          <div class="series-body">
+            <h3>同桌这条线</h3>
+            <p>围绕同桌之间的边界感展开，讲清“我没有生气”和“我其实有点在意”之间的差别，适合用于班级共读与讨论。</p>
+            <div class="meta"><span>同龄相处</span><span>情绪管理</span><span>每周一话</span></div>
+            <div class="series-actions">
+              <button class="mini like" type="button" data-count="112" aria-pressed="false">♥ 赞 <span>112</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="series" data-tags="自信 习惯" data-title="第二遍更好 成长漫画短篇集">
+          <figure class="series-figure">
+            <img src="https://images.unsplash.com/photo-1560785496-3c9d27877182?auto=format&fit=crop&w=900&q=70" alt="第二遍更好系列呈现反复练习与自我肯定主题的成长漫画页面" loading="lazy" width="900" height="563">
+            <span class="badge">短篇集</span>
+          </figure>
+          <div class="series-body">
+            <h3>第二遍更好</h3>
+            <p>关于反复练习的习惯与自我肯定，故事不回避挫败，也不美化努力，只呈现一次比上一次更好的真实幅度。</p>
+            <div class="meta"><span>自信建立</span><span>习惯养成</span><span>主题合集</span></div>
+            <div class="series-actions">
+              <button class="mini like" type="button" data-count="58" aria-pressed="false">♥ 赞 <span>58</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="series" data-tags="相处 习惯 情绪" data-title="三步道歉法 亲子共读成长漫画">
+          <figure class="series-figure">
+            <img src="https://images.unsplash.com/photo-1544717297-fa95b6ee9643?auto=format&fit=crop&w=900&q=70" alt="三步道歉法系列展示青少年成长漫画中的对话与和解场景" loading="lazy" width="900" height="563">
+            <span class="badge">亲子共读</span>
+          </figure>
+          <div class="series-body">
+            <h3>三步道歉法</h3>
+            <p>把道歉拆成承认、解释、修正三个步骤，让“对不起”不再是一句空话，而是能被执行三次的具体行动。</p>
+            <div class="meta"><span>同龄相处</span><span>习惯养成</span><span>每月一期</span></div>
+            <div class="series-actions">
+              <button class="mini like" type="button" data-count="86" aria-pressed="false">♥ 赞 <span>86</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="result-note" id="emptyNote" hidden>没有找到匹配的成长漫画系列，试试更短的关键词，例如“情绪”或“自信”。</p>
+    </div>
+  </section>
+
+  <section id="guides" aria-labelledby="guidesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">Reading Method</span>
+        <h2 id="guidesTitle">亲子共读成长漫画的四步法</h2>
+        <p>很多家长拿到成长漫画后不知道从哪里聊起。我们把共读流程拆成四步，每一步都只做一件事，一轮控制在十分钟内，孩子不累，大人也不焦虑。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>先看画面，不急着读字</h3>
+          <p>让孩子先描述画面里人物在做什么、表情如何、周围是什么场景。只看图不说话，反而更容易把真实感受说出来。</p>
+        </article>
+        <article class="step">
+          <h3>找到最关键的一格</h3>
+          <p>一话成长漫画通常只有一个情绪转折点。请孩子指出“最让他停下来的那一格”，再解释为什么停在那里。</p>
+        </article>
+        <article class="step">
+          <h3>换位问一句</h3>
+          <p>“如果你在现场，你会怎么做？”把校园成长漫画里的冲突接回到真实生活，孩子给自己出的方案，比任何道理都更深。</p>
+        </article>
+        <article class="step">
+          <h3>用一句话收尾</h3>
+          <p>家长和孩子各说一句收获，不评分、不纠正。共读的价值在于留下一个可被记住的短句，而不是一份正确结论。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="manifestoTitle">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=1100&q=70" alt="教师在班级中使用9178成长漫画分镜讨论卡，组织青少年成长漫画共读活动" loading="lazy" width="1100" height="825">
+      </figure>
+      <div>
+        <span class="tagline">Manifesto</span>
+        <h2 id="manifestoTitle">为什么我们坚持“可共读”的成长漫画</h2>
+        <p>孩子独自读漫画，往往读的是情节；家长和孩子一起读，读到的才是彼此。9178成长漫画在设计每一话时，都会留出一个“对话缺口”——不是信息缺失，而是故意给孩子找话说的地方。</p>
+        <p>我们不提供标准答案，也不承诺速效。我们更在意的，是让一幅画成为家庭里那句一直没说出口的话的开场白。</p>
+        <ul class="checklist">
+          <li>每话结尾保留一个开放提问，鼓励共读对话继续</li>
+          <li>敏感议题标注建议阅读年龄与引导提示</li>
+          <li>提供可打印的讨论卡，适配班会与家庭使用</li>
+          <li>角色设定避免刻板印象，不美化竞争与比较</li>
+          <li>画面字体与分镜保持低负担阅读节奏</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics" aria-labelledby="topicsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">Topics &amp; Notes</span>
+        <h2 id="topicsTitle">成长议题观察手记</h2>
+        <p>我们持续整理家庭与课堂中的真实片段，作为成长漫画选题的来源。以下手记同时适合家长与教师在共读前快速了解议题背景。</p>
+      </div>
+      <div class="grid g2">
+        <article class="article">
+          <span class="tag">情绪管理</span>
+          <h3>把“别哭”换成“我看到了”</h3>
+          <p>在编辑《情绪晴雨表》时，我们统计了家庭记录中出现频率最高的安慰语，其中“别哭”排在前三。改画之后，主角听到的第一句话变成了“我看到了，你现在很难受”，故事的走向明显不同。成长漫画要做的，是把有效的回应方式直接摆到画面上。</p>
+          <div class="article-foot">
+            <span class="meta">9178成长漫画编辑部</span>
+            <button class="mini copy" type="button" data-copy="成长漫画观察：把“别哭”换成“我看到了”，情绪更容易被接住。">复制链接</button>
+          </div>
+        </article>
+        <article class="article">
+          <span class="tag">自信建立</span>
+          <h3>自信不是口号，是一串小证据</h3>
+          <p>《举手的那一秒》收到的读者留言里，出现最多的词是“紧张”。我们没有让主角突然变勇敢，而是让她先记住三次“完成了”的经验：举到一半的手、说完的半句话、被同学接住的观点。自信在成长漫画里必须看得见证据，才留得住。</p>
+          <div class="article-foot">
+            <span class="meta">9178成长漫画编辑部</span>
+            <button class="mini copy" type="button" data-copy="成长漫画观察：自信不是口号，是一串看得见的小证据。">复制链接</button>
+          </div>
+        </article>
+        <article class="article">
+          <span class="tag">习惯养成</span>
+          <h3>十分钟的“出门前仪式”</h3>
+          <p>《书包里的闹钟》把复杂的计划表压缩成出门前十分钟的五个动作，顺序固定、画面固定。读者反馈说，孩子看完第二天就在门口照着做。习惯类成长漫画的关键不在强调自律，而在降低启动难度。</p>
+          <div class="article-foot">
+            <span class="meta">教学协作组</span>
+            <button class="mini copy" type="button" data-copy="成长漫画观察：习惯养成的关键是降低启动难度，而不是强调自律。">复制链接</button>
+          </div>
+        </article>
+        <article class="article">
+          <span class="tag">同龄相处</span>
+          <h3>和好之前，先允许不说好话</h3>
+          <p>《三步道歉法》最初版本里，主角道歉得很顺利，编辑组认为这不符合真实。修改后，道歉第一步允许对方暂时不回应。校园成长漫画如果只展示圆满结局，反而会让正在等待和解的孩子觉得失败。</p>
+          <div class="article-foot">
+            <span class="meta">9178成长漫画编辑部</span>
+            <button class="mini copy" type="button" data-copy="成长漫画观察：和解之前，先允许彼此暂时不说好话。">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">FAQ</span>
+        <h2 id="faqTitle">关于9178成长漫画的常见问题</h2>
+        <p>以下问题来自家长与教师的真实询问，如需进一步了解，可通过页面底部的方式联系我们。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>9178成长漫画适合什么年龄段的孩子阅读？</summary>
+          <p>主体读者为小学中高年级到初中阶段的学生。低龄段建议亲子共读并由家长引导画面讨论；初中以上可独立阅读，并参与阅读社团的延展话题。部分涉及情绪的章节会单独标注建议年龄。</p>
+        </details>
+        <details>
+          <summary>家长如何与孩子一起共读成长漫画？</summary>
+          <p>可以按四步法进行：先看画面不读字，再找最关键的一格，接着换位问一句“你会怎么做”，最后用一句话收尾。全程控制在十分钟左右，重点在于对话，不在于读完多少话数。</p>
+        </details>
+        <details>
+          <summary>成长漫画如何支持学校班会与阅读社团使用？</summary>
+          <p>我们为班会课与阅读社团准备了分镜讨论卡和阅读任务单，可按情绪管理、自信建立、习惯养成、同龄相处四类主题分组使用。教师可组织角色扮演、观点记录与小组分享，适配单节课时长。</p>
+        </details>
+        <details>
+          <summary>连载更新节奏是怎样的？</summary>
+          <p>主线校园成长漫画每周更新一话，主题短篇集每月上线一期，亲子共读栏目每双周推送一次导读与任务建议。更新日历会提前两周在订阅邮件中公布。</p>
+        </details>
+        <details>
+          <summary>在线上浏览与阅读纸质书能否保持一致的体验？</summary>
+          <p>可以。我们的分镜比例按竖屏与开本双标准设计，线上连载与纸质合集使用同一套分镜逻辑，页边预留翻页节奏，避免出现一处好看、一处拥挤的情况。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <span class="tagline">Subscribe</span>
+          <h2 id="contactTitle">订阅成长漫画双周报</h2>
+          <p>每两周一封邮件，包含最新连载、亲子共读导读与一条可当场使用的讨论问题。我们不发促销，也可以随时退订。</p>
+        </div>
+        <div>
+          <form class="form-row" id="subForm" novalidate>
+            <label class="skip" for="email">邮箱地址</label>
+            <input id="email" name="email" type="email" placeholder="请输入常用邮箱" autocomplete="email">
+            <button class="btn btn-primary" type="submit">立即订阅</button>
+          </form>
+          <p class="form-msg" id="subMsg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h3>9178成长漫画</h3>
+      <p>专注青少年成长主题漫画的原创工作室，作品覆盖情绪管理、自信建立、习惯养成与同龄相处，适合亲子共读与校园阅读活动使用。</p>
+      <p>创作方向：成长漫画 · 校园成长漫画 · 亲子共读漫画</p>
+    </div>
+    <div>
+      <h3>内容导航</h3>
+      <ul>
+        <li><a href="#about">关于工作室</a></li>
+        <li><a href="#series">漫画系列目录</a></li>
+        <li><a href="#guides">共读四步法</a></li>
+        <li><a href="#topics">议题观察手记</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>阅读支持</h3>
+      <ul>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">订阅双周报</a></li>
+        <li><a href="#series">主题筛选</a></li>
+        <li><a href="#guides">讨论卡说明</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>联系我们</h3>
+      <ul>
+        <li><a href="mailto:hello@9178growth.example">hello@9178growth.example</a></li>
+        <li>工作时间：周一至周五 10:00–18:00</li>
+        <li>合作方向：学校阅读项目 · 出版合集</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 9178成长漫画 · 保留所有权利</span>
+    <span>本站内容以成长漫画创作为核心，持续更新中</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="top-btn" id="topBtn" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('is-open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast 工具 */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('is-on');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('is-on'); }, 2200);
+  }
+
+  /* 系列筛选 + 搜索 */
+  var grid = document.getElementById('seriesGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.series'));
+  var note = document.getElementById('resultNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var searchInput = document.getElementById('seriesSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var activeFilter = 'all';
+
+  function applyFilters(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var title = (card.getAttribute('data-title') || '') + ' ' + card.textContent;
+      var matchFilter = (activeFilter === 'all') || tags.indexOf(activeFilter) !== -1;
+      var matchQuery = !q || title.toLowerCase().indexOf(q) !== -1;
+      var show = matchFilter && matchQuery;
+      card.hidden = !show;
+      if(show) visible++;
+    });
+    note.textContent = '共显示 ' + visible + ' 部系列。';
+    emptyNote.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-on'); });
+      chip.classList.add('is-on');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+  searchInput.addEventListener('input', applyFilters);
+
+  /* 点赞与收藏 */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    var saveBtn = e.target.closest('.save');
+    var copyBtn = e.target.closest('.copy');
+
+    if(likeBtn){
+      var span = likeBtn.querySelector('span');
+      var base = parseInt(likeBtn.getAttribute('data-count'), 10);
+      var liked = likeBtn.classList.toggle('liked');
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      span.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已点赞，感谢支持这部成长漫画' : '已取消点赞');
+      return;
+    }
+
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入我的收藏夹' : '已从收藏夹移除');
+      return;
+    }
+
+    if(copyBtn){
+      var text = copyBtn.getAttribute('data-copy') || location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('链接已复制到剪贴板');
+        }, function(){
+          showToast('复制失败，请手动选择文本');
+        });
+      } else {
+        showToast('当前浏览器不支持复制，请手动选择文本');
+      }
+    }
+  });
+
+  /* 订阅表单 */
+  var form = document.getElementById('subForm');
+  var msg = document.getElementById('subMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('email').value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if(!ok){
+      msg.textContent = '请填写有效的邮箱地址，例如 name@example.com';
+      document.getElementById('email').focus();
+      return;
+    }
+    msg.textContent = '订阅成功！下一期成长漫画双周报将发送到 ' + email;
+    form.reset();
+    showToast('订阅成功，欢迎加入9178成长漫画共读计划');
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ topBtn.classList.add('is-on'); }
+    else { topBtn.classList.remove('is-on'); }
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = ['about','series','guides','topics','faq','contact'];
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          var id = entry.target.id;
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) obs.observe(el);
+    });
+  }
+})();
+</script>
+</body>
+</html>
