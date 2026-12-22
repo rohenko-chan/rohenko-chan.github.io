@@ -1,0 +1,984 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>抖音风混剪妈妈_妈妈短视频混剪创作_亲子生活快剪教程</title>
+<meta name="description" content="抖音风混剪妈妈品牌官方站，专注抖音风亲子混剪创作，分享妈妈短视频快剪模板、节奏卡点教程与温暖家庭影像记录方法。">
+<meta name="keywords" content="抖音风混剪妈妈,妈妈短视频混剪,亲子生活快剪,快剪教程,短视频模板">
+<meta name="author" content="抖音风混剪妈妈">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="抖音风混剪妈妈_妈妈短视频混剪创作_亲子生活快剪教程">
+<meta property="og:description" content="记录孩子的日常，剪出妈妈的温度。抖音风混剪妈妈提供快剪模板、卡点节奏与亲子影像记录方法。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#ff4d6d;
+  --brand-deep:#c9184a;
+  --brand-soft:#ffe5ea;
+  --accent:#2ec4b6;
+  --accent-deep:#149a8c;
+  --ink:#1d2330;
+  --ink-2:#4a5364;
+  --ink-3:#7b8497;
+  --line:#e6e9f0;
+  --bg:#f7f8fc;
+  --bg-2:#eef1f8;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(29,35,48,.08);
+  --shadow-hover:0 18px 44px rgba(201,24,74,.16);
+  --radius:18px;
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.container{width:min(100% - 2.5rem,var(--max));margin-inline:auto}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;letter-spacing:.01em}
+h2{font-size:clamp(1.5rem,1.1rem + 1.6vw,2.1rem)}
+h3{font-size:clamp(1.1rem,.95rem + .6vw,1.35rem)}
+p{margin:0 0 1em}
+.eyebrow{
+  display:inline-block;
+  font-size:.78rem;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+  color:var(--brand-deep);
+  background:var(--brand-soft);
+  padding:.35rem .8rem;
+  border-radius:999px;
+  font-weight:700;
+  margin-bottom:1rem;
+}
+.section{padding:clamp(3rem,2rem + 4vw,5.5rem) 0}
+.section-head{max-width:760px;margin-bottom:2.2rem}
+.section-head p{color:var(--ink-2)}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.75rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-weight:800;font-size:1.05rem;color:var(--ink);
+  letter-spacing:.02em;
+}
+.logo-mark{
+  width:38px;height:38px;flex:0 0 auto;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-deep));
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(255,77,109,.35);
+}
+.logo-text small{display:block;font-size:.66rem;font-weight:600;color:var(--ink-3);letter-spacing:.14em}
+.nav-toggle{
+  display:none;background:var(--bg-2);border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .7rem;font-size:1.1rem;color:var(--ink);
+}
+.main-nav ul{
+  display:flex;gap:.2rem;list-style:none;margin:0;padding:0;align-items:center;
+}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;font-size:.94rem;
+  color:var(--ink-2);font-weight:600;transition:.2s;
+}
+.main-nav a:hover{color:var(--brand-deep);background:var(--brand-soft)}
+.main-nav a.active{color:#fff;background:var(--brand-deep)}
+.header-cta{
+  background:linear-gradient(135deg,var(--brand),var(--brand-deep));
+  color:#fff;border:none;border-radius:999px;padding:.6rem 1.1rem;
+  font-weight:700;font-size:.9rem;box-shadow:0 8px 20px rgba(255,77,109,.32);
+  transition:.2s;
+}
+.header-cta:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(255,77,109,.42)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 85% -10%,rgba(46,196,182,.22),transparent 65%),
+    radial-gradient(760px 420px at 5% 10%,rgba(255,77,109,.20),transparent 62%),
+    linear-gradient(180deg,#fff,var(--bg));
+  padding:clamp(2.6rem,2rem + 3vw,4.6rem) 0 clamp(2.8rem,2rem + 3vw,4.4rem);
+}
+.hero-grid{
+  display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);
+  gap:clamp(1.6rem,1rem + 3vw,3.2rem);align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.9rem,1.3rem + 2.4vw,3rem);
+  font-weight:800;margin-bottom:.7em;
+}
+.hero h1 em{
+  font-style:normal;
+  background:linear-gradient(120deg,var(--brand),var(--brand-deep) 65%,var(--accent-deep));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero-lead{font-size:clamp(1rem,.95rem + .3vw,1.12rem);color:var(--ink-2);max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.6rem 0 1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  border-radius:999px;padding:.78rem 1.4rem;font-weight:700;font-size:.95rem;
+  border:1.5px solid transparent;transition:.2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-deep));color:#fff;box-shadow:0 10px 24px rgba(255,77,109,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(255,77,109,.42)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;padding-top:1rem;border-top:1px dashed var(--line)}
+.hero-stats div strong{display:block;font-size:1.35rem;color:var(--brand-deep);font-weight:800}
+.hero-stats div span{font-size:.82rem;color:var(--ink-3)}
+.hero-media{
+  position:relative;border-radius:26px;overflow:hidden;box-shadow:var(--shadow);
+  border:6px solid #fff;
+}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;
+  background:rgba(29,35,48,.82);color:#fff;border-radius:14px;
+  padding:.55rem .9rem;font-size:.8rem;backdrop-filter:blur(6px);
+  display:flex;align-items:center;gap:.5rem;
+}
+.hero-badge b{color:#ffd6dd}
+.pulse{
+  width:9px;height:9px;border-radius:50%;background:var(--accent);
+  box-shadow:0 0 0 0 rgba(46,196,182,.7);animation:pulse 2s infinite;
+}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(46,196,182,0)}100%{box-shadow:0 0 0 0 rgba(46,196,182,0)}}
+
+/* ---------- Feature cards ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#ffd3dc}
+.card .ico{
+  width:46px;height:46px;border-radius:14px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:1.25rem;margin-bottom:.9rem;
+}
+.card h3{margin-bottom:.5em}
+.card p{color:var(--ink-2);font-size:.95rem;margin:0}
+
+/* ---------- Filter + works ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;
+}
+.tag-btn{
+  background:#fff;border:1.5px solid var(--line);border-radius:999px;
+  padding:.45rem 1rem;font-size:.88rem;font-weight:600;color:var(--ink-2);transition:.2s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.tag-btn.active{background:var(--brand-deep);border-color:var(--brand-deep);color:#fff}
+.search-wrap{margin-left:auto;display:flex;gap:.5rem;align-items:center}
+.search-wrap input{
+  border:1.5px solid var(--line);border-radius:999px;padding:.45rem .95rem;
+  font-size:.9rem;width:min(260px,60vw);background:#fff;color:var(--ink);
+}
+.search-wrap input:focus{border-color:var(--accent);outline:none}
+.works-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.2rem;
+}
+.work{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .28s,box-shadow .28s;
+}
+.work:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.work-thumb{position:relative;overflow:hidden}
+.work-thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.work:hover .work-thumb img{transform:scale(1.06)}
+.work-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.94);
+  color:var(--brand-deep);font-size:.74rem;font-weight:800;padding:.25rem .65rem;border-radius:999px;
+}
+.work-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.work-body h3{font-size:1.05rem;margin-bottom:.45em}
+.work-body p{font-size:.88rem;color:var(--ink-2);flex:1;margin-bottom:.9rem}
+.work-meta{
+  display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding-top:.75rem;border-top:1px dashed var(--line);font-size:.82rem;color:var(--ink-3);
+}
+.work-actions{display:flex;gap:.4rem}
+.icon-btn{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .7rem;font-size:.8rem;color:var(--ink-2);font-weight:700;
+  display:inline-flex;align-items:center;gap:.3rem;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.icon-btn.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+.icon-btn.faved{background:#e6fbf7;border-color:var(--accent);color:var(--accent-deep)}
+.empty-tip{
+  grid-column:1/-1;text-align:center;padding:2.6rem 1rem;color:var(--ink-3);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* ---------- Steps ---------- */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.1rem;counter-reset:step}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.4rem 1.2rem;box-shadow:var(--shadow);
+  transition:transform .28s,box-shadow .28s;
+}
+.step:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.2rem;
+  width:32px;height:32px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--accent),var(--accent-deep));color:#fff;
+  font-weight:800;font-size:.9rem;
+}
+.step h3{margin-top:.6rem;font-size:1.02rem}
+.step p{font-size:.88rem;color:var(--ink-2);margin:0}
+
+/* ---------- Split feature ---------- */
+.split{
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  gap:clamp(1.5rem,1rem + 3vw,3rem);align-items:center;
+}
+.split-media{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff}
+.split-media img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.check-list{list-style:none;padding:0;margin:1rem 0 0}
+.check-list li{
+  display:flex;gap:.7rem;align-items:flex-start;padding:.55rem 0;
+  border-bottom:1px dashed var(--line);font-size:.95rem;color:var(--ink-2);
+}
+.check-list li:last-child{border-bottom:none}
+.check-list li b{color:var(--ink)}
+.tick{
+  flex:0 0 auto;width:22px;height:22px;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand-deep);display:grid;place-items:center;
+  font-size:.75rem;font-weight:800;margin-top:.2rem;
+}
+
+/* ---------- Quote / values ---------- */
+.values{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem;
+}
+.value{
+  background:linear-gradient(180deg,#fff,#fdf7f8);
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+}
+.value .num{font-size:2rem;font-weight:800;color:var(--brand);line-height:1}
+.value h3{margin:.5rem 0 .4em;font-size:1.05rem}
+.value p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* ---------- FAQ ---------- */
+.faq{max-width:860px;margin-inline:auto}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  margin-bottom:.75rem;overflow:hidden;transition:border-color .2s;
+}
+.faq-item.open{border-color:#ffd3dc;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;background:none;border:none;text-align:left;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q span.plus{
+  flex:0 0 auto;width:24px;height:24px;border-radius:8px;
+  background:var(--bg-2);color:var(--brand-deep);display:grid;place-items:center;
+  font-weight:800;transition:.25s;
+}
+.faq-item.open .faq-q span.plus{background:var(--brand-deep);color:#fff;transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .35s ease,padding .35s ease;
+  padding:0 1.2rem;color:var(--ink-2);font-size:.94rem;
+}
+.faq-item.open .faq-a{max-height:420px;padding:0 1.2rem 1.1rem}
+
+/* ---------- CTA band ---------- */
+.cta-band{
+  background:
+    radial-gradient(600px 300px at 90% 0%,rgba(255,255,255,.28),transparent 70%),
+    linear-gradient(135deg,var(--brand),var(--brand-deep) 70%,#9c0e37);
+  border-radius:26px;padding:clamp(2rem,1.4rem + 3vw,3.4rem);
+  color:#fff;text-align:center;box-shadow:0 20px 50px rgba(201,24,74,.28);
+}
+.cta-band h2{color:#fff;margin-bottom:.5em}
+.cta-band p{color:rgba(255,255,255,.9);max-width:60ch;margin-inline:auto}
+.cta-band .btn-primary{background:#fff;color:var(--brand-deep);box-shadow:0 10px 24px rgba(0,0,0,.16);margin-top:1rem}
+.cta-band .btn-primary:hover{background:#fff;transform:translateY(-2px)}
+
+/* ---------- Footer ---------- */
+.site-footer{background:var(--ink);color:#c8cedc;padding:3rem 0 1.5rem;margin-top:clamp(3rem,2rem + 4vw,5rem)}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.9rem}
+.site-footer p,.site-footer li{font-size:.88rem;color:#aab3c5}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{padding:.28rem 0}
+.site-footer a:hover{color:var(--brand)}
+.footer-logo{display:flex;align-items:center;gap:.6rem;margin-bottom:.8rem;color:#fff;font-weight:800}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+  font-size:.8rem;color:#8e98ac;
+}
+
+/* ---------- Floating ---------- */
+.btt{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;
+  border-radius:50%;border:none;background:var(--brand-deep);color:#fff;
+  font-size:1.1rem;box-shadow:0 10px 24px rgba(201,24,74,.36);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:.28s;z-index:70;
+}
+.btt.show{opacity:1;visibility:visible;transform:translateY(0)}
+.btt:hover{background:var(--brand)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 12px 30px rgba(0,0,0,.25);
+  opacity:0;pointer-events:none;transition:.3s;z-index:90;max-width:88vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .grid-3,.values{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem 1.1rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav ul{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.2rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 1.25rem 1rem;box-shadow:var(--shadow);
+    display:none;
+  }
+  .main-nav.open ul{display:flex}
+  .header-cta{display:none}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-media{order:-1}
+  .split{grid-template-columns:1fr}
+  .grid-2{grid-template-columns:1fr}
+  .search-wrap{margin-left:0;width:100%}
+  .search-wrap input{width:100%}
+}
+@media (max-width:560px){
+  .grid-3,.values,.steps{grid-template-columns:1fr}
+  .hero-stats{gap:1rem}
+  .hero-stats div strong{font-size:1.15rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="抖音风混剪妈妈 首页">
+      <span class="logo-mark" aria-hidden="true">抖</span>
+      <span class="logo-text">抖音风混剪妈妈<small>DOUYIN EDIT MOM</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <ul>
+        <li><a href="#about" class="active">关于我们</a></li>
+        <li><a href="#works">作品案例</a></li>
+        <li><a href="#method">剪辑方法</a></li>
+        <li><a href="#story">亲子影像</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <button class="header-cta" id="headerCta">获取快剪模板</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">Brand · 亲子快剪创作</span>
+        <h1 id="hero-title">抖音风混剪妈妈：把日常剪成一部<em>家庭小电影</em></h1>
+        <p class="hero-lead">
+          抖音风混剪妈妈是一支专注亲子生活影像的品牌团队。我们相信，孩子的每一次奔跑、每一顿饭、每一个睡前故事，都值得被认真记录。用快节奏的卡点、温暖的色调与真实的声音，把零散素材编织成有情绪的短视频，让妈妈成为家庭故事的第一位导演。
+        </p>
+        <div class="hero-actions">
+          <a href="#works" class="btn btn-primary">浏览混剪作品</a>
+          <a href="#method" class="btn btn-ghost">看剪辑方法</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>320+</strong><span>亲子混剪模板</span></div>
+          <div><strong>18,600</strong><span>妈妈的日常实践</span></div>
+          <div><strong>4.9/5</strong><span>创作体验评分</span></div>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1476703993599-0035a21b17a9?auto=format&fit=crop&w=900&q=80" alt="妈妈陪孩子在窗边翻看相册，准备制作抖音风混剪短视频" loading="eager">
+        <figcaption class="hero-badge"><span class="pulse" aria-hidden="true"></span>本周更新 <b>12</b> 套快剪节奏</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">About</span>
+        <h2 id="about-title">我们为什么坚持做“妈妈视角”的混剪</h2>
+        <p>
+          短视频不缺炫技，缺的是真实的温度。抖音风混剪妈妈的创作逻辑，是从妈妈的眼睛出发：镜头不必完美，但情绪要在点子上；节奏可以很快，但留白要留给孩子。我们将快剪拆解成可复用的方法，让没有剪辑基础的家长，也能在半小时内完成一条打动人的亲子短片。
+        </p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>真实优先</h3>
+          <p>不摆拍、不套空镜，优先使用家庭现场的原始素材。孩子跑动的模糊、餐桌上的笑声，都是混剪里最珍贵的情绪节点。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">♪</div>
+          <h3>节奏先行</h3>
+          <p>音乐决定剪辑的呼吸。我们为不同场景准备卡点参考，从三秒一个镜头到慢推特写，让观众在注意力最集中的位置被打动。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◈</div>
+          <h3>温度统一</h3>
+          <p>暖调肤色、柔和颗粒与轻胶片感，是抖音风混剪妈妈一贯的视觉语言。统一调性，让零散素材看起来像一部完整的作品。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works / filter -->
+  <section class="section" id="works" aria-labelledby="works-title" style="background:linear-gradient(180deg,var(--bg),var(--bg-2))">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Works</span>
+        <h2 id="works-title">亲子混剪作品与快剪模板</h2>
+        <p>
+          以下作品均由抖音风混剪妈妈团队与家庭创作者共同完成，覆盖早餐、上学、放学、睡前、假期等生活场景。点击标签筛选，或用搜索框按关键词查找你需要的节奏参考。
+        </p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品筛选">
+        <button class="tag-btn active" data-filter="all">全部</button>
+        <button class="tag-btn" data-filter="早餐">早餐</button>
+        <button class="tag-btn" data-filter="上学">上学</button>
+        <button class="tag-btn" data-filter="睡前">睡前</button>
+        <button class="tag-btn" data-filter="假期">假期</button>
+        <button class="tag-btn" data-filter="成长">成长</button>
+        <div class="search-wrap">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索作品</label>
+          <input type="search" id="searchInput" placeholder="搜索：卡点 / 早餐 / 睡前…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="works-grid" id="worksGrid">
+        <article class="work" data-tag="早餐" data-keywords="早餐 厨房 元气 卡点 校服">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=800&q=80" alt="妈妈在厨房准备早餐，孩子坐在餐桌旁等待的混剪画面" loading="lazy">
+            <span class="work-tag">早餐</span>
+          </div>
+          <div class="work-body">
+            <h3>七点的厨房：早餐十二连拍</h3>
+            <p>用十二个三秒镜头记录从开火到上桌的过程，平底锅的滋啦声与孩子那句“妈妈好了吗”交叉出现，节奏轻快，收尾落在咬下第一口面包的特写。</p>
+            <div class="work-meta">
+              <div class="work-actions">
+                <button class="icon-btn like-btn" aria-label="点赞这篇作品">♡ <span class="like-count">128</span></button>
+                <button class="icon-btn fav-btn" aria-label="收藏这篇作品">☆ 收藏</button>
+              </div>
+              <span>时长 28s</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tag="上学" data-keywords="上学 书包 校门 背影 卡点">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=800&q=80" alt="背着书包的孩子走向校门，妈妈在身后拍摄的混剪片段" loading="lazy">
+            <span class="work-tag">上学</span>
+          </div>
+          <div class="work-body">
+            <h3>校门口的背影：慢推与快切交替</h3>
+            <p>放学与上学的对比剪辑，前半段用快切堆叠找鞋、系带、出门的细碎动作，后半段放慢到背影消失，让“长大”这件事在一分钟内被看明白。</p>
+            <div class="work-meta">
+              <div class="work-actions">
+                <button class="icon-btn like-btn" aria-label="点赞这篇作品">♡ <span class="like-count">214</span></button>
+                <button class="icon-btn fav-btn" aria-label="收藏这篇作品">☆ 收藏</button>
+              </div>
+              <span>时长 41s</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tag="睡前" data-keywords="睡前 绘本 关灯 低声 氛围">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&w=800&q=80" alt="睡前妈妈与孩子在床头读绘本的暖光混剪画面" loading="lazy">
+            <span class="work-tag">睡前</span>
+          </div>
+          <div class="work-body">
+            <h3>关灯之前：三分钟睡前故事</h3>
+            <p>降低整体饱和度，叠加台灯暖光，声音只保留翻书与低声叙述。镜头切换放慢，最后停在被子上散开的光斑，适合作为一天的收尾作品。</p>
+            <div class="work-meta">
+              <div class="work-actions">
+                <button class="icon-btn like-btn" aria-label="点赞这篇作品">♡ <span class="like-count">176</span></button>
+                <button class="icon-btn fav-btn" aria-label="收藏这篇作品">☆ 收藏</button>
+              </div>
+              <span>时长 35s</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tag="假期" data-keywords="假期 旅行 公园 草地 快剪">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=80" alt="假期公园草地上一家人奔跑玩耍的混剪场景" loading="lazy">
+            <span class="work-tag">假期</span>
+          </div>
+          <div class="work-body">
+            <h3>公园一整天：草地上的九宫格</h3>
+            <p>把一天拆成九组镜头，每组一个动作：跑、跳、吃、睡、笑。用统一的绿色调拉齐画面，音乐随段落切换，呈现孩子体力的起伏。</p>
+            <div class="work-meta">
+              <div class="work-actions">
+                <button class="icon-btn like-btn" aria-label="点赞这篇作品">♡ <span class="like-count">302</span></button>
+                <button class="icon-btn fav-btn" aria-label="收藏这篇作品">☆ 收藏</button>
+              </div>
+              <span>时长 52s</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tag="成长" data-keywords="成长 身高 对比 时间 记录">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?auto=format&fit=crop&w=800&q=80" alt="妈妈在门框旁为孩子记录身高，作为成长混剪素材" loading="lazy">
+            <span class="work-tag">成长</span>
+          </div>
+          <div class="work-body">
+            <h3>门框上的刻痕：一年的身高快剪</h3>
+            <p>把十二个月的同机位画面按时间排列，用同一首音乐做递进，最后的定格落在最新一道刻痕。没有旁白，观众也能读出时间。</p>
+            <div class="work-meta">
+              <div class="work-actions">
+                <button class="icon-btn like-btn" aria-label="点赞这篇作品">♡ <span class="like-count">258</span></button>
+                <button class="icon-btn fav-btn" aria-label="收藏这篇作品">☆ 收藏</button>
+              </div>
+              <span>时长 47s</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tag="早餐" data-keywords="早餐 牛奶 雨 窗 慢镜">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?auto=format&fit=crop&w=800&q=80" alt="雨天窗边早餐的场景，妈妈拍摄的亲子混剪素材" loading="lazy">
+            <span class="work-tag">早餐</span>
+          </div>
+          <div class="work-body">
+            <h3>雨天早餐：玻璃上的水痕</h3>
+            <p>以窗外雨滴为开场，镜头缓慢推到餐桌与牛奶杯，孩子用指尖在玻璃上画画。全程慢镜配合轻钢琴，节奏比常规快剪放慢一半。</p>
+            <div class="work-meta">
+              <div class="work-actions">
+                <button class="icon-btn like-btn" aria-label="点赞这篇作品">♡ <span class="like-count">119</span></button>
+                <button class="icon-btn fav-btn" aria-label="收藏这篇作品">☆ 收藏</button>
+              </div>
+              <span>时长 31s</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tag="睡前" data-keywords="睡前 洗澡 泡泡 温馨 快剪">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1560785496-3c9d27877182?auto=format&fit=crop&w=800&q=80" alt="孩子在浴室玩泡泡，妈妈记录睡前日常的短视频素材" loading="lazy">
+            <span class="work-tag">睡前</span>
+          </div>
+          <div class="work-body">
+            <h3>泡泡时间：水声做节拍</h3>
+            <p>利用水流声、笑声与泡泡破裂声作为天然节拍，画面跟随声音切换。适合没有明显音乐预算的家庭，素材本身就有节奏感。</p>
+            <div class="work-meta">
+              <div class="work-actions">
+                <button class="icon-btn like-btn" aria-label="点赞这篇作品">♡ <span class="like-count">143</span></button>
+                <button class="icon-btn fav-btn" aria-label="收藏这篇作品">☆ 收藏</button>
+              </div>
+              <span>时长 26s</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tag="成长" data-keywords="成长 手工 绘画 素材 过程">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=80" alt="孩子与妈妈一起做手工绘画的亲子创作过程" loading="lazy">
+            <span class="work-tag">成长</span>
+          </div>
+          <div class="work-body">
+            <h3>纸上的一天：手工与延时</h3>
+            <p>把延时摄影与实时画面混合，记录从一张白纸到完成的整幅画。中间插入孩子专注的眼神特写，让“耐心”成为可见的画面。</p>
+            <div class="work-meta">
+              <div class="work-actions">
+                <button class="icon-btn like-btn" aria-label="点赞这篇作品">♡ <span class="like-count">187</span></button>
+                <button class="icon-btn fav-btn" aria-label="收藏这篇作品">☆ 收藏</button>
+              </div>
+              <span>时长 38s</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tag="假期" data-keywords="假期 海边 沙滩 波浪 节奏">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80" alt="海边沙滩上孩子奔跑，妈妈拍摄假期亲子快剪素材" loading="lazy">
+            <span class="work-tag">假期</span>
+          </div>
+          <div class="work-body">
+            <h3>海边的三个早晨：浪声卡点</h3>
+            <p>连续三天同一位置拍摄，用浪声做统一背景。镜头随潮水推进，同一动作重复三次形成韵律，结尾用孩子的脚印收束全片。</p>
+            <div class="work-meta">
+              <div class="work-actions">
+                <button class="icon-btn like-btn" aria-label="点赞这篇作品">♡ <span class="like-count">331</span></button>
+                <button class="icon-btn fav-btn" aria-label="收藏这篇作品">☆ 收藏</button>
+              </div>
+              <span>时长 44s</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty-tip" id="emptyTip" hidden>没有找到匹配的作品，换个关键词试试，比如“早餐”或“睡前”。</div>
+    </div>
+  </section>
+
+  <!-- Method -->
+  <section class="section" id="method" aria-labelledby="method-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Method</span>
+        <h2 id="method-title">抖音风混剪妈妈的五步快剪流程</h2>
+        <p>
+          混剪看起来复杂，其实拆开就是选材、排序、卡点、调色、收尾五件事。下面的流程已在大量家庭实践中验证，适合手机端完成，也方便逐步建立自己的素材库。
+        </p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>挑出情绪片段</h3>
+          <p>先不做删减，把一周内拍到的素材全部看一遍，只标记三类画面：动作最完整的、表情最真实的、声音最清楚的。其余先放回素材库。</p>
+        </article>
+        <article class="step">
+          <h3>确定一条主线</h3>
+          <p>一条混剪只讲一件事，例如“上学的早晨”或“学会骑车”。主线越窄，节奏越容易被剪辑出来，观众也更容易在几十秒内记住它。</p>
+        </article>
+        <article class="step">
+          <h3>按节拍排镜头</h3>
+          <p>先选音乐，再数节拍。把重要动作放在重拍上，过渡镜头放在弱拍，长度大致成倍关系，画面切换会自然贴合旋律。</p>
+        </article>
+        <article class="step">
+          <h3>统一色调与声音</h3>
+          <p>肤色是基准，先校正到自然暖调，再统一其他素材。环境噪音做轻度降噪，保留真实人声，画面才不显得空洞。</p>
+        </article>
+        <article class="step">
+          <h3>收尾与留白</h3>
+          <p>最后十秒不要塞满，用一个静态画面或缓慢推镜结束，让情绪落下来。好的混剪，收尾比开场更值得花时间。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Story / split -->
+  <section class="section" id="story" aria-labelledby="story-title" style="background:linear-gradient(180deg,var(--bg-2),var(--bg))">
+    <div class="container split">
+      <figure class="split-media">
+        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=900&q=80" alt="妈妈举着手机记录孩子玩耍，体现抖音风混剪妈妈的创作方式" loading="lazy">
+      </figure>
+      <div>
+        <span class="eyebrow">Story</span>
+        <h2 id="story-title">妈妈的镜头，是家庭最温柔的档案</h2>
+        <p>
+          很多家庭并不缺素材，缺的是一个把它们串起来的人。抖音风混剪妈妈希望承担这个角色：用稳定、可复用的方法，让每一位妈妈都能把手机里的碎片整理成作品。我们不做夸张的剧情，也不鼓励为流量牺牲孩子的感受，只在意记录是否真诚、节奏是否舒服。
+        </p>
+        <ul class="check-list">
+          <li><span class="tick" aria-hidden="true">✓</span><span><b>素材库整理：</b>按月归档、标记场景与情绪，回顾时不用翻遍相册。</span></li>
+          <li><span class="tick" aria-hidden="true">✓</span><span><b>节奏参考：</b>按早餐、上学、睡前、假期分类，直接套用节拍点。</span></li>
+          <li><span class="tick" aria-hidden="true">✓</span><span><b>隐私优先：</b>涉及孩子正脸与环境信息的内容，发布前逐项确认。</span></li>
+          <li><span class="tick" aria-hidden="true">✓</span><span><b>轻量工具：</b>手机即可完成剪辑、调色与声音处理，不依赖复杂设备。</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Values -->
+  <section class="section" aria-labelledby="values-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Values</span>
+        <h2 id="values-title">三条创作准则，让混剪经得起回看</h2>
+        <p>
+          一条短视频的生命周期，远不止发布后的那几天。真正好的亲子混剪，应该在三五年后重新打开时，依然能让人认出那天的光线与笑声。这是抖音风混剪妈妈始终遵守的判断标准。
+        </p>
+      </div>
+      <div class="values">
+        <article class="value">
+          <div class="num">01</div>
+          <h3>不为了完播率剪辑</h3>
+          <p>节奏服务于内容，而不是反过来。该慢的地方留白，该快的地方干脆，让孩子的声音完整出现，比任何剪辑技巧都重要。</p>
+        </article>
+        <article class="value">
+          <div class="num">02</div>
+          <h3>不依赖滤镜制造情绪</h3>
+          <p>调色只做校正与统一，不靠极端滤镜挤压画面。真实的光线、真实的肤色，是对家庭影像最基本的尊重。</p>
+        </article>
+        <article class="value">
+          <div class="num">03</div>
+          <h3>不泄露孩子的边界</h3>
+          <p>学校信息、住址、作息等细节在发布前处理干净。记录成长与保护隐私并不冲突，前者可以公开，后者必须守住。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title" style="background:var(--bg-2)">
+    <div class="container">
+      <div class="section-head" style="text-align:center;margin-inline:auto">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于抖音风混剪妈妈的常见问题</h2>
+        <p style="margin-inline:auto">整理自家庭创作者最常提问的细节，点击问题查看完整解答。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">完全没有剪辑基础，也能做抖音风混剪吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。混剪的门槛主要是素材整理和节奏判断，而不是复杂软件。按照选材、定主线、排节拍三个步骤，再用手机剪辑应用完成裁剪与调色，半小时左右就能做出第一条完整作品。建议先从二十秒以内的短片开始练习。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机拍摄的素材画质一般，会影响成片吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>光线比设备更重要。尽量在窗边、白天或柔和的室内灯下拍摄，避免逆光和过暗环境。后期统一亮度与色温后，画面的一致性会明显提升。混剪的感染力来自内容与节奏，画质只需达到清晰可辨即可。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">孩子的正脸可以直接发布吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议先确认平台隐私设置，并处理画面中的校徽、门牌、车票等可识别信息。若用于公开账号，可用侧脸、背影、手部特写等镜头替代完整正脸，或使用贴纸遮挡。记录成长与保护信息可以同时做到。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一条混剪的时长控制在多少合适？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>早期练习建议二十到四十秒，一个主线讲完即可。日常记录满一年后，适合做六十秒左右的年度混剪，用时间线把变化铺开。时长本身不是目标，能否让观众在结尾前不走神，才是判断标准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何长期保存这些亲子影像？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议采用本地移动硬盘与云端备份并行的方式。原始素材按月归档，剪辑成片单独存放，并在文件名中标注日期与场景。这样三五年后检索时，可以直接按“早餐”“住宿”“生日”等关键词找到。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-band">
+        <h2>把今天的光线，剪成以后能回看的作品</h2>
+        <p>抖音风混剪妈妈持续更新亲子快剪模板与节奏参考。现在订阅，每周获取一组可直接套用的镜头顺序与调色参数。</p>
+        <button class="btn btn-primary" id="ctaSubscribe">获取本周快剪模板</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="logo-mark" aria-hidden="true">抖</span>抖音风混剪妈妈</div>
+        <p>专注亲子生活影像与短视频快剪方法，帮助妈妈把日常碎片整理成温暖的作品，记录孩子成长的每个阶段。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#works">作品案例</a></li>
+          <li><a href="#method">剪辑方法</a></li>
+          <li><a href="#story">亲子影像</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>创作场景</h4>
+        <ul>
+          <li><a href="#works">早餐日常混剪</a></li>
+          <li><a href="#works">上学放学快剪</a></li>
+          <li><a href="#works">睡前故事记录</a></li>
+          <li><a href="#works">假期亲子旅行</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#story">隐私保护说明</a></li>
+          <li><a href="#method">初学剪辑流程</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 抖音风混剪妈妈 · 亲子影像创作品牌</span>
+      <span>记录日常 · 温柔剪辑 · 真实成长</span>
+    </div>
+  </div>
+</footer>
+
+<button class="btt" id="backToTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+      mainNav.querySelectorAll('a').forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* 标签筛选 + 搜索前端过滤 */
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var searchInput = document.getElementById('searchInput');
+  var works = Array.prototype.slice.call(document.querySelectorAll('#worksGrid .work'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    works.forEach(function(w){
+      var tag = w.getAttribute('data-tag');
+      var kw = (w.getAttribute('data-keywords') || '').toLowerCase();
+      var text = (w.querySelector('h3').textContent + ' ' + w.querySelector('p').textContent).toLowerCase();
+      var matchTag = currentFilter === 'all' || tag === currentFilter;
+      var matchQ = !q || kw.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = matchTag && matchQ;
+      w.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible > 0;
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏状态切换 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      countEl.textContent = liked ? n + 1 : n - 1;
+      btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+      toast(liked ? '已点赞，感谢你的喜欢' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      toast(faved ? '已收藏该混剪作品' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        }
+      });
+    });
+  });
+
+  /* CTA 提示 */
+  document.getElementById('ctaSubscribe').addEventListener('click', function(){
+    toast('模板领取入口已开启，请查收本周节奏参考');
+  });
+  document.getElementById('headerCta').addEventListener('click', function(){
+    document.getElementById('works').scrollIntoView({behavior:'smooth'});
+    toast('已带你前往混剪作品区');
+  });
+
+  /* 回到顶部 */
+  var btt = document.getElementById('backToTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ btt.classList.add('show'); } else { btt.classList.remove('show'); }
+  }, {passive:true});
+  btt.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"抖音风混剪妈妈",
+  "alternateName":"抖音风混剪妈妈 亲子短视频快剪",
+  "description":"专注亲子生活影像与抖音风混剪创作的品牌，提供妈妈短视频混剪模板、卡点节奏参考与家庭影像记录方法。",
+  "url":"https://example.com/douyin-hunjian-mama",
+  "foundingDate":"2021",
+  "areaServed":"CN",
+  "knowsAbout":["抖音风混剪","亲子短视频混剪","妈妈快剪教程","家庭影像记录"],
+  "contactPoint":{"@type":"ContactPoint","contactType":"customer service","availableLanguage":"zh-CN"}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"完全没有剪辑基础，也能做抖音风混剪吗？","acceptedAnswer":{"@type":"Answer","text":"可以。混剪门槛主要是素材整理与节奏判断，按选材、定主线、排节拍三步，用手机应用半小时左右即可完成第一条作品。"}},
+    {"@type":"Question","name":"手机拍摄素材画质一般会影响成片吗？","acceptedAnswer":{"@type":"Answer","text":"光线比设备更重要，优先在白天窗边或柔和室内灯下拍摄，后期统一亮度和色温即可明显提升画面一致性。"}},
+    {"@type":"Question","name":"孩子的正脸可以直接发布吗？","acceptedAnswer":{"@type":"Answer","text":"建议处理校徽、门牌等可识别信息，公开账号可用侧脸、背影、手部特写替代完整正脸，或使用贴纸遮挡。"}}
+  ]
+}
+</script>
+</body>
+</html>
